@@ -1,0 +1,480 @@
+/* Clock Owl Website - Global Styles for WordPress/Elementor */
+
+/* CSS Variables */
+:root {
+  --primary-black: #000000;
+  --primary-white: #ffffff;
+  --primary-grey: #6b7280;
+  --light-grey: #f3f4f6;
+  --dark-grey: #374151;
+  --vedham-gold: #FFC300;
+  --vedham-gold-hover: #e6af00;
+  --success-green: #10b981;
+  --error-red: #ef4444;
+  --border-color: #e5e7eb;
+}
+
+/* Reset and Base Styles */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.6;
+  color: var(--primary-black);
+  background-color: var(--primary-white);
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+  color: var(--primary-black);
+}
+
+h1 {
+  font-size: 3rem;
+  letter-spacing: -0.025em;
+}
+
+h2 {
+  font-size: 2.25rem;
+}
+
+h3 {
+  font-size: 1.5rem;
+}
+
+p {
+  margin-bottom: 1rem;
+  color: var(--primary-grey);
+}
+
+/* Button Styles */
+.btn-primary {
+  background-color: var(--primary-black);
+  color: var(--primary-white);
+  padding: 12px 24px;
+  border: none;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.btn-primary:hover {
+  background-color: var(--dark-grey);
+  color: var(--primary-white);
+  text-decoration: none;
+}
+
+.btn-vedham {
+  background-color: var(--vedham-gold);
+  color: var(--primary-black);
+  padding: 12px 24px;
+  border: none;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.btn-vedham:hover {
+  background-color: var(--vedham-gold-hover);
+  color: var(--primary-black);
+  text-decoration: none;
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: var(--primary-black);
+  padding: 12px 24px;
+  border: 2px solid var(--primary-black);
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.btn-outline:hover {
+  background-color: var(--primary-black);
+  color: var(--primary-white);
+  text-decoration: none;
+}
+
+/* Card Styles */
+.product-card {
+  background: var(--primary-white);
+  border: 1px solid var(--border-color);
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.product-card:hover {
+  border-color: var(--primary-black);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.card {
+  background: var(--primary-white);
+  border: 1px solid var(--border-color);
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+/* Header Styles */
+.site-header {
+  background: var(--primary-white);
+  border-bottom: 1px solid var(--border-color);
+  padding: 1rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primary-black);
+  text-decoration: none;
+}
+
+.logo:hover {
+  color: var(--primary-black);
+  text-decoration: none;
+}
+
+/* Navigation */
+.main-nav a {
+  color: var(--primary-grey);
+  text-decoration: none;
+  font-weight: 500;
+  margin: 0 1rem;
+  transition: color 0.3s ease;
+}
+
+.main-nav a:hover {
+  color: var(--primary-black);
+  text-decoration: none;
+}
+
+/* Vedham Page Specific Styles */
+.vedham-hero {
+  background: linear-gradient(135deg, var(--vedham-gold) 0%, var(--vedham-gold-hover) 100%);
+  color: var(--primary-black);
+  padding: 5rem 0;
+}
+
+.vedham-section {
+  padding: 5rem 0;
+}
+
+.vedham-process-step {
+  text-align: center;
+  padding: 2rem;
+}
+
+.vedham-process-step .step-number {
+  width: 4rem;
+  height: 4rem;
+  background: var(--vedham-gold);
+  color: var(--primary-black);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0 auto 1rem;
+}
+
+.vedham-benefit {
+  text-align: center;
+  padding: 2rem;
+  border: 1px solid var(--border-color);
+  transition: all 0.3s ease;
+}
+
+.vedham-benefit:hover {
+  border-color: var(--vedham-gold);
+  transform: translateY(-2px);
+}
+
+.vedham-benefit-icon {
+  color: var(--vedham-gold);
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+/* Product Purchase Cards */
+.purchase-card {
+  background: var(--primary-white);
+  border: 1px solid var(--border-color);
+  padding: 2rem;
+  text-align: center;
+  transition: all 0.3s ease;
+  height: 100%;
+}
+
+.purchase-card:hover {
+  border-color: var(--vedham-gold);
+  transform: translateY(-2px);
+}
+
+.purchase-card .price {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--primary-black);
+  margin: 1rem 0;
+}
+
+/* Admin Panel Styles */
+.admin-dashboard {
+  background: var(--light-grey);
+  min-height: 100vh;
+  padding: 2rem 0;
+}
+
+.admin-card {
+  background: var(--primary-white);
+  border: 1px solid var(--border-color);
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.admin-order-status {
+  padding: 0.5rem 1rem;
+  border-radius: 0.25rem;
+  font-weight: 600;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+}
+
+.admin-order-paid {
+  background-color: var(--success-green);
+  color: var(--primary-white);
+}
+
+.admin-order-pending {
+  background-color: var(--error-red);
+  color: var(--primary-white);
+}
+
+/* Form Styles */
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: var(--primary-black);
+}
+
+.form-control {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid var(--border-color);
+  background: var(--primary-white);
+  color: var(--primary-black);
+  transition: border-color 0.3s ease;
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: var(--primary-black);
+  box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.1);
+}
+
+/* Modal Styles */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  padding: 1rem;
+}
+
+.modal-content {
+  background: var(--primary-white);
+  max-width: 500px;
+  width: 100%;
+  padding: 2rem;
+  position: relative;
+}
+
+.modal-close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: var(--primary-grey);
+}
+
+.modal-close:hover {
+  color: var(--primary-black);
+}
+
+/* Utility Classes */
+.text-center {
+  text-align: center;
+}
+
+.text-left {
+  text-align: left;
+}
+
+.text-right {
+  text-align: right;
+}
+
+.mb-0 { margin-bottom: 0; }
+.mb-1 { margin-bottom: 0.5rem; }
+.mb-2 { margin-bottom: 1rem; }
+.mb-3 { margin-bottom: 1.5rem; }
+.mb-4 { margin-bottom: 2rem; }
+.mb-5 { margin-bottom: 3rem; }
+
+.mt-0 { margin-top: 0; }
+.mt-1 { margin-top: 0.5rem; }
+.mt-2 { margin-top: 1rem; }
+.mt-3 { margin-top: 1.5rem; }
+.mt-4 { margin-top: 2rem; }
+.mt-5 { margin-top: 3rem; }
+
+.p-0 { padding: 0; }
+.p-1 { padding: 0.5rem; }
+.p-2 { padding: 1rem; }
+.p-3 { padding: 1.5rem; }
+.p-4 { padding: 2rem; }
+.p-5 { padding: 3rem; }
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2rem;
+  }
+  
+  h2 {
+    font-size: 1.75rem;
+  }
+  
+  .vedham-hero {
+    padding: 3rem 0;
+  }
+  
+  .vedham-section {
+    padding: 3rem 0;
+  }
+  
+  .purchase-card {
+    margin-bottom: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.75rem;
+  }
+  
+  .btn-primary,
+  .btn-vedham,
+  .btn-outline {
+    width: 100%;
+    text-align: center;
+  }
+  
+  .modal-content {
+    margin: 1rem;
+    padding: 1.5rem;
+  }
+}
+
+/* WooCommerce Compatibility */
+.woocommerce .button {
+  background-color: var(--primary-black);
+  color: var(--primary-white);
+  border: none;
+  padding: 12px 24px;
+  font-weight: 600;
+}
+
+.woocommerce .button:hover {
+  background-color: var(--dark-grey);
+  color: var(--primary-white);
+}
+
+.woocommerce .button.alt {
+  background-color: var(--vedham-gold);
+  color: var(--primary-black);
+}
+
+.woocommerce .button.alt:hover {
+  background-color: var(--vedham-gold-hover);
+  color: var(--primary-black);
+}
+
+/* Cart and Checkout Styles */
+.woocommerce-cart .cart_totals,
+.woocommerce-checkout .checkout_coupon {
+  background: var(--light-grey);
+  padding: 2rem;
+  border: 1px solid var(--border-color);
+}
+
+.woocommerce table.shop_table {
+  border: 1px solid var(--border-color);
+}
+
+.woocommerce table.shop_table th,
+.woocommerce table.shop_table td {
+  border-bottom: 1px solid var(--border-color);
+  padding: 1rem;
+}
+
+/* Animation Classes */
+.fade-in {
+  animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.slide-up {
+  animation: slideUp 0.3s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(10px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}

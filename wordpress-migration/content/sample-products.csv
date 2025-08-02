@@ -1,0 +1,87 @@
+ID,Type,SKU,Name,Published,Is featured?,Visibility in catalog,Short description,Description,Date sale price starts,Date sale price ends,Tax status,Tax class,In stock?,Stock,Low stock amount,Backorders allowed?,Sold individually?,Weight (kg),Length (cm),Width (cm),Height (cm),Allow customer reviews?,Purchase note,Sale price,Regular price,Categories,Tags,Shipping class,Images,Download limit,Download expiry days,Parent,Grouped products,Upsells,Cross-sells,External URL,Button text,Position,Attribute 1 name,Attribute 1 value(s),Attribute 1 visible,Attribute 1 global,Attribute 2 name,Attribute 2 value(s),Attribute 2 visible,Attribute 2 global,Meta: _ghee_purity,Meta: _cow_breed,Meta: _production_method
+,simple,VEDHAM-1KG,Vedham Pure Desi Cow Ghee - 1kg,1,1,visible,"The Full Jar - Traditional Bilona method ghee from A2 Gir cows","<h3>Experience Pure Tradition</h3>
+<p>Our 1kg jar of Vedham Pure Desi Cow Ghee represents the pinnacle of traditional dairy craftsmanship. Made using the ancient Bilona method from A2 Gir cow milk, this golden elixir brings centuries of Ayurvedic wisdom to your kitchen.</p>
+
+<h4>Key Features:</h4>
+<ul>
+<li>100% Pure A2 Gir Cow Ghee</li>
+<li>Traditional Bilona Method</li>
+<li>Rich in Vitamins A, D, E, K</li>
+<li>Natural Antioxidants</li>
+<li>No Preservatives or Additives</li>
+<li>FSSAI Certified</li>
+</ul>
+
+<h4>Health Benefits:</h4>
+<ul>
+<li>Aids Digestion with Butyric Acid</li>
+<li>Boosts Immunity</li>
+<li>Supports Heart Health</li>
+<li>Enhances Brain Function</li>
+<li>Promotes Healthy Skin</li>
+</ul>
+
+<p>Perfect for cooking, baking, or enjoying the traditional way with warm rotis. Each jar contains the essence of purity and the promise of authentic taste.</p>",,,,taxable,,1,,,0,1,1,,,,,1,,1499,1499,"Ghee, Vedham, Dairy","pure, desi, cow ghee, bilona, traditional, a2, organic",,https://images.pexels.com/photos/6544373/pexels-photo-6544373.jpeg,,,,,,,,,0,Size,1kg,1,0,,,,,100%,A2 Gir Cow,Traditional Bilona Method
+,simple,VEDHAM-500G,Vedham Pure Desi Cow Ghee - 500g,1,1,visible,"The Trial Jar - Perfect size to experience Vedham quality","<h3>Perfect Introduction to Purity</h3>
+<p>Our 500g jar of Vedham Pure Desi Cow Ghee is the perfect way to experience the exceptional quality and taste of traditional Bilona ghee. Ideal for smaller households or those trying our premium ghee for the first time.</p>
+
+<h4>Key Features:</h4>
+<ul>
+<li>100% Pure A2 Gir Cow Ghee</li>
+<li>Traditional Bilona Method</li>
+<li>Rich in Vitamins A, D, E, K</li>
+<li>Natural Antioxidants</li>
+<li>No Preservatives or Additives</li>
+<li>FSSAI Certified</li>
+</ul>
+
+<h4>Health Benefits:</h4>
+<ul>
+<li>Aids Digestion with Butyric Acid</li>
+<li>Boosts Immunity</li>
+<li>Supports Heart Health</li>
+<li>Enhances Brain Function</li>
+<li>Promotes Healthy Skin</li>
+</ul>
+
+<p>This convenient size is perfect for daily use and allows you to experience the difference that pure, traditional ghee makes in your cooking and health.</p>",,,,taxable,,1,,,0,1,0.5,,,,,1,,799,799,"Ghee, Vedham, Dairy","pure, desi, cow ghee, bilona, traditional, a2, organic",,https://images.pexels.com/photos/6544373/pexels-photo-6544373.jpeg,,,,,,,,,0,Size,500g,1,0,,,,,100%,A2 Gir Cow,Traditional Bilona Method
+,simple,SAMSUNG-PHONE,Samsung Galaxy Smartphone,1,0,visible,"Latest Android smartphone with amazing camera and long battery life","<p>Experience the latest in smartphone technology with this Samsung Galaxy device. Featuring an advanced camera system, long-lasting battery, and sleek design perfect for modern life.</p>
+
+<h4>Key Features:</h4>
+<ul>
+<li>High-resolution camera system</li>
+<li>All-day battery life</li>
+<li>Fast processor</li>
+<li>Ample storage space</li>
+<li>5G connectivity</li>
+</ul>",,,,taxable,,1,,,0,1,0.2,,,,,1,25999,29999,Electronics,"smartphone, samsung, android, mobile",,https://images.pexels.com/photos/699122/pexels-photo-699122.jpeg,,,,,,,,,0,,,,,,,,,,,
+,simple,BT-HEADPHONES,Bluetooth Wireless Headphones,1,0,visible,"Premium quality wireless headphones with noise cancellation","<p>Immerse yourself in crystal-clear audio with these premium Bluetooth headphones. Featuring active noise cancellation and comfortable design for extended listening sessions.</p>
+
+<h4>Features:</h4>
+<ul>
+<li>Active Noise Cancellation</li>
+<li>30+ hour battery life</li>
+<li>Premium sound quality</li>
+<li>Comfortable over-ear design</li>
+<li>Quick charge capability</li>
+</ul>",,,,taxable,,1,,,0,1,0.3,,,,,1,3499,4999,Electronics,"headphones, bluetooth, wireless, audio",,https://images.pexels.com/photos/3394650/pexels-photo-3394650.jpeg,,,,,,,,,0,,,,,,,,,,,
+,simple,COTTON-TSHIRT,Cotton Casual T-Shirt,1,0,visible,"Comfortable 100% cotton t-shirt available in multiple colors","<p>Stay comfortable and stylish with this premium 100% cotton t-shirt. Perfect for casual wear, featuring a classic fit and soft, breathable fabric.</p>
+
+<h4>Features:</h4>
+<ul>
+<li>100% Pure Cotton</li>
+<li>Pre-shrunk fabric</li>
+<li>Classic fit</li>
+<li>Available in multiple colors</li>
+<li>Machine washable</li>
+</ul>",,,,taxable,,1,,,0,1,0.2,,,,,1,599,899,Clothing,"t-shirt, cotton, casual, clothing",,https://images.pexels.com/photos/1598505/pexels-photo-1598505.jpeg,,,,,,,,,0,,,,,,,,,,,
+,simple,COFFEE-BEANS,Premium Coffee Beans,1,0,visible,"Freshly roasted premium coffee beans from the best plantations","<p>Wake up to the rich aroma and bold flavor of our premium coffee beans. Sourced from the finest plantations and roasted to perfection for the ultimate coffee experience.</p>
+
+<h4>Features:</h4>
+<ul>
+<li>Freshly roasted beans</li>
+<li>Single origin quality</li>
+<li>Rich, bold flavor</li>
+<li>Perfect for all brewing methods</li>
+<li>Sealed for freshness</li>
+</ul>",,,,taxable,,1,,,0,1,0.5,,,,,1,,799,"Home, Food & Beverages","coffee, beans, premium, fresh",,https://images.pexels.com/photos/1695052/pexels-photo-1695052.jpeg,,,,,,,,,0,,,,,,,,,,,

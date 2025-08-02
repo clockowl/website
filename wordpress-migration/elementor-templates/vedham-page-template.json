@@ -1,0 +1,272 @@
+{
+  "version": "0.4",
+  "title": "Vedham Product Page Template",
+  "type": "page",
+  "content": [
+    {
+      "id": "vedham-hero",
+      "elType": "section",
+      "settings": {
+        "background_background": "gradient",
+        "background_color": "#FFC300",
+        "background_color_b": "#e6af00",
+        "padding": {
+          "unit": "px",
+          "top": "100",
+          "right": "0",
+          "bottom": "100",
+          "left": "0"
+        }
+      },
+      "elements": [
+        {
+          "id": "vedham-hero-container",
+          "elType": "container",
+          "elements": [
+            {
+              "id": "vedham-hero-content",
+              "elType": "column",
+              "settings": {
+                "_column_size": 50
+              },
+              "elements": [
+                {
+                  "id": "vedham-title",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "VEDHAM",
+                    "size": "custom",
+                    "custom_size": {
+                      "unit": "px",
+                      "size": 64
+                    },
+                    "color": "#000000",
+                    "typography_font_weight": "700"
+                  }
+                },
+                {
+                  "id": "vedham-subtitle",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Experience Purity: Traditional Bilona Ghee",
+                    "size": "h2",
+                    "color": "#000000"
+                  }
+                },
+                {
+                  "id": "vedham-description",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "Crafted with love using the ancient Bilona method from A2 Gir cow milk. Every jar contains the golden essence of tradition and purity.",
+                    "text_color": "#000000"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "vedham-hero-image",
+              "elType": "column",
+              "settings": {
+                "_column_size": 50
+              },
+              "elements": [
+                {
+                  "id": "vedham-product-image",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "url": "https://images.pexels.com/photos/6544373/pexels-photo-6544373.jpeg"
+                    },
+                    "image_size": "large"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bilona-process",
+      "elType": "section",
+      "settings": {
+        "background_color": "#f3f4f6",
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "0",
+          "bottom": "80",
+          "left": "0"
+        }
+      },
+      "elements": [
+        {
+          "id": "process-heading",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "The Bilona Method",
+            "size": "h2",
+            "align": "center",
+            "color": "#000000"
+          }
+        },
+        {
+          "id": "process-steps",
+          "elType": "container",
+          "elements": [
+            {
+              "id": "step-1",
+              "elType": "column",
+              "settings": {
+                "_column_size": 33
+              },
+              "elements": [
+                {
+                  "id": "step-1-icon",
+                  "elType": "widget",
+                  "widgetType": "icon",
+                  "settings": {
+                    "icon": {
+                      "value": "fas fa-circle",
+                      "library": "fa-solid"
+                    },
+                    "primary_color": "#FFC300",
+                    "size": {
+                      "unit": "px",
+                      "size": 60
+                    },
+                    "align": "center"
+                  }
+                },
+                {
+                  "id": "step-1-title",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Curdling",
+                    "size": "h3",
+                    "align": "center"
+                  }
+                },
+                {
+                  "id": "step-1-desc",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "Fresh A2 milk is naturally curdled",
+                    "align": "center"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purchase-section",
+      "elType": "section",
+      "settings": {
+        "background_color": "#ffffff",
+        "padding": {
+          "unit": "px",
+          "top": "80",
+          "right": "0",
+          "bottom": "80",
+          "left": "0"
+        }
+      },
+      "elements": [
+        {
+          "id": "purchase-heading",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Choose Your Path to Purity",
+            "size": "h2",
+            "align": "center",
+            "color": "#000000"
+          }
+        },
+        {
+          "id": "product-cards",
+          "elType": "container",
+          "elements": [
+            {
+              "id": "full-jar-card",
+              "elType": "column",
+              "settings": {
+                "_column_size": 33,
+                "background_color": "#ffffff",
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1"
+                },
+                "border_color": "#e5e7eb",
+                "padding": {
+                  "unit": "px",
+                  "top": "30",
+                  "right": "30",
+                  "bottom": "30",
+                  "left": "30"
+                }
+              },
+              "elements": [
+                {
+                  "id": "full-jar-title",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "The Full Jar",
+                    "size": "h3",
+                    "align": "center"
+                  }
+                },
+                {
+                  "id": "full-jar-size",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "Size: 1 kg",
+                    "align": "center"
+                  }
+                },
+                {
+                  "id": "full-jar-price",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "₹1499",
+                    "size": "h2",
+                    "align": "center",
+                    "color": "#000000"
+                  }
+                },
+                {
+                  "id": "full-jar-button",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Add to Cart",
+                    "background_color": "#FFC300",
+                    "color": "#000000",
+                    "size": "lg"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
